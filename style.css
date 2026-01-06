@@ -1,0 +1,97 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  padding-top: 60px;
+}
+
+.container {
+  background: white;
+  width: 420px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  background: #111827;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #374151;
+}
+
+ul {
+  padding: 0;
+}
+
+li {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-left: 5px solid #ef4444;
+}
+
+li.done {
+  background: #ecfdf5;
+  border-left-color: #22c55e;
+}
+
+.task-text {
+  flex: 1;
+  margin-left: 10px;
+}
+
+.task-text.done {
+  text-decoration: line-through;
+  color: #6b7280;
+}
+
+.icon {
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: 14px;
+  padding: 6px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.icon.delete {
+  color: #ef4444;
+}
+
+.icon.edit {
+  color: #22c55e;
+}
+
+.icon:hover {
+  background: #f3f4f6;
+  transform: scale(1.1);
+}
